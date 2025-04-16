@@ -6,4 +6,8 @@ It can be installed by command
 `pip3 install https://github.com/a-a-maly/moscow-robots/archive/refs/heads/main.zip`  
 or  
 `pip3 install https://github.com/a-a-maly/moscow-robots/archive/refs/tags/v.0.0.1.zip`  
-if you need a specific tag.
+if you need a specific tag.  
+
+Its graphics functionality is currently based on [pygame](https://www.pygame.org/) library. 
+
+ 
